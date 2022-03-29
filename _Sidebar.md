@@ -1,6 +1,6 @@
 #### Proyecto inmobiliaria  - Java
 * [Requerimientos](Requerimientos)
-* [Listado de Casos de Uso](Casos-de-Uso)
-* [Diseño - Diagrama de clases](Diagrama-clases)
+* [abonar apartamento,nombre y identificacion ](valor a deber,tipo de apartamento a recibir )
+
 
 
