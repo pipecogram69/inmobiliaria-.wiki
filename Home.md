@@ -2,4 +2,4 @@ aplicación con el fin de vender apartamentos con diferentes costos y diferentes
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
-| Base de datos |SqLite|
+
