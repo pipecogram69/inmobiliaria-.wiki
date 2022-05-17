@@ -10,10 +10,19 @@ Aplicación con el fin de vender apartamentos en un edificio de 24 pisos con 10 
 
 
 -150´000.000 apartamentos del piso 1-9 
+
+
+
 -180´000.000 apartamentos del piso 10-18
+
+
+
 -200´000.000 apartamentos del piso 19-24
 
-al lleb¿nar toda la informacion sera generado el comprobante de pago o de abono con su respectivo apartamento a elegir 
+
+
+
+al llenar toda la informacion sera generado el comprobante de pago o de abono con su respectivo apartamento a elegir 
  
 | Requerimientos | Versión |
 |------|-----|
