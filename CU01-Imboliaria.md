@@ -21,7 +21,8 @@
 | | 4. Validar que el numero de identificacion sea correcto|
 | | 5. Validar  monto pagado del apartamento |
 | | 6. Validar mondo a deber del apartamento |
-| | 7. validad informacion y tipo de apartamento. |
+| | 7. Validar tipo de apartamento comprado  |
+| | 8. validad informacion del apartamento comprado o abonado  |
 
 
 ## Excepciones
