@@ -3,6 +3,9 @@
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
 | [CU01](CU01-Imboliaria) | Inmobiliaria.   | Alta | 
+| [CU02](CU01-Imboliaria) | Inmobiliaria.   | Alta | 
+
+
 
 
 
