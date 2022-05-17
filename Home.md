@@ -1,4 +1,14 @@
 Aplicación con el fin de vender apartamentos en un edificio de 24 pisos con 10 apartamentos por cada piso estos apartamentos seran apartados,abonados o comprados con uns datos a elegir como tipo de piso a solicitar y valor a elegir ademas de unos datos personales solicitados
+
+
+
+
+
+
+
+
+
+
 -150´000.000 apartamentos del piso 1-9 
 -180´000.000 apartamentos del piso 10-18
 -200´000.000 apartamentos del piso 19-24
