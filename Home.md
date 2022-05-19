@@ -27,4 +27,6 @@ al llenar toda la informacion sera generado el comprobante de pago o de abono co
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
+| Junit |4.8.2 o superior|
+| GestorArchivos |2.0|
 
