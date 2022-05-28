@@ -1,4 +1,4 @@
-Aplicación con el fin de vender apartamentos en un edificio de 24 pisos con 10 apartamentos por cada piso, por ello se  deben ingresar los datos de usuario,posteriormente generaria un formulario a diligenciar con los datos de usuario al finalizar esto genera un comprobante de pago y salgo pendiente de el apartamento
+Aplicación para vender apartamentos en un edificio de 24 pisos con 10 apartamentos por cada piso, por ello se  deben ingresar los datos de usuario,posteriormente generaria un formulario a diligenciar con los datos de usuario al finalizar esto genera un comprobante de pago y salgo pendiente de el apartamento
 
 
 
