@@ -1,6 +1,5 @@
 | Campo| Información|
 | -----| ---- |
-| Autor | Felipe cortes - 27/05/2022 |
 | Nombre | Generar Formulario    |
 | Descripción | Aplicacion con el fin  de poder vender diferentes tipos de apartamentos con diferentes valores que son 150,180,200 millones de pesos el edificio tiene 10 pisos de venta al publico se puede ver su información del apartamento  con nombre completo del comprador numero de documento valor abonado y valor apagar además de tipo de apartamento en la compra . ) |
 | Datos entrada| Nombre, identificación y tipo de apartamento valor de abono  |
