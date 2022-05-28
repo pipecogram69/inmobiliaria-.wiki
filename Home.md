@@ -18,7 +18,7 @@ Aplicación para vender apartamentos en un edificio de 24 pisos con 10 apartamen
 
 
 
-al llenar toda la informacion sera generado el comprobante de pago o de abono con su respectivo apartamento a elegir 
+Al llenar toda la informacion sera generado el comprobante de pago o de abono con su respectivo apartamento a elegir 
  
 | Requerimientos | Versión |
 |------|-----|
