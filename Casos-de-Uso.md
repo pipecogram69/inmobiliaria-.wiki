@@ -2,7 +2,7 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01-inmobiliaria ) | Crear Ventana    | Alta | 
+| [CU01](CU01-Crear-Ventana ) | Crear Ventana    | Alta | 
 | [CU02](CU02-inmobiliaria) | Consultar su Compra   | Alta | 
 | [CU03](CU03-inmobiliaria) | Saldo pendiente   | Alta |
 
