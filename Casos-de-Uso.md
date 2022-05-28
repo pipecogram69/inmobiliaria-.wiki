@@ -2,9 +2,9 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01-Inmobiliaria) | Inmobiliaria.   | Alta | 
-| [CU02](CU02-Inmobiliaria) | Comprobante.   | Alta | 
-
+| [CU01](CU01-Inmobiliaria) | crear ventana    | Alta | 
+| [CU02](CU02-Inmobiliaria) | Consltar su compra   | Alta | 
+| [CU03](CU03-Inmobiliaria) | consuta saldo   | Alta |
 
 
 
