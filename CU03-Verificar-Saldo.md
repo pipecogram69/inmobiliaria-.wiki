@@ -1,11 +1,10 @@
 | Campo| Información|
 | -----| ---- |
-| Autor | Felipe cortes - 28/03/2022 |
 | Nombre | Verificar Saldo  |
-| Descripción | ventana con el fin de alamacenar y dar a observar el saldo pendiente a deber sobre el apartamento adquirido al comparar el valor del apartamento con el abono inicial esto da como resultado el saldo pendiente) |
-| Datos entrada| completar ventanas anteriores con la infmormacion personal a solicitar  |
-| Datos salida| saldo pendiente a deber sobre el apartamento  |
-| Actor | usuario |
+| Descripción | Ventana con el fin de alamacenar y dar a observar el saldo pendiente a deber sobre el apartamento adquirido al comparar el valor del apartamento con el abono inicial esto da como resultado el saldo pendiente) |
+| Datos entrada| Completar ventanas anteriores con la infmormacion personal a solicitar  |
+| Datos salida| Saldo pendiente a deber sobre el apartamento  |
+| Actor | Usuario |
 | Requerimiento  base  | RQ03|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
