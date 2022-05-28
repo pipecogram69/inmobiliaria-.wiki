@@ -1,15 +1,15 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Felipe cortes - 28/03/2022 |
-| Nombre | COMPRA |
-| Descripción | El comprador deberá elegir entre alguno de los 3 apartamentos en venta y saber con que valor debe apartar el apartamento sera abonado y reservado al comprador al final de la compra será entregado . ) |
+| Nombre | Consultar compra  |
+| Descripción | El comprador deberá elegir entre alguno de los 3 apartamentos en venta y saber con que valor debe apartar el apartamento sera abonado y reservado al comprdor con los datos solicitados como Nombre,Identificacion,Numero de apartamento . ) |
 | Datos entrada| nombre, identificación y tipo de apartamento ,valor de abono  |
 | Datos salida| valor restante a pagar , cuotas de apartamento , fecha de entrega  |
 | Actor | usuario |
 | Requerimiento  base  | RQ02|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![](https://i.picasion.com/pic92/cc501ec38fcb1883013ba5c5e91b5a35.gif)
+| Mockup| ![](https://i.picasion.com/pic92/f0c6b0f31e8faf3ccf6194177f2ab1f0.gif)
 ## Flujo
 
 | Actor | Sistema|
