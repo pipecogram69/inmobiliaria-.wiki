@@ -4,7 +4,7 @@
 |-------------------------|---------------|-------------------------|
 | [CU01](CU01-Crear-Ventana ) | Crear Ventana    | Alta | 
 | [CU02](CU02-Consultar-Compra) | Consultar  Compra   | Alta | 
-| [CU03](CU03-Saldo-Pendiente) | Saldo pendiente   | Alta |
+| [CU03](CU03-Verificar-Saldo) | Saldo pendiente   | Alta |
 
 
 
