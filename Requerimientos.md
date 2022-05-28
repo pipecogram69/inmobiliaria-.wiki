@@ -4,5 +4,5 @@
 
 | Código| Descripción | Usuario | Desarrollador  | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ02 |  Aportar los datos solicitados del saldo pendiente de el apartamento comprado al completar los datos solicitados por esta misma estos son,Nombre,Identificacion,Valor apartamento,Abono de aoartamento,Numero de apartamento,al compretar estos datos sera creado el saldo pendiente a deber de este mismo ,esta funcionalidad"ABONAR" permite abonar el saldo pendiente de el apartamento hasta consegir una deuda cero  .| Giovanny Alexander  | Felipe Cortes |
+| RQ02 |  Aportar los datos solicitados del saldo pendiente de el apartamento comprado al completar los datos solicitados por esta misma estos son,Nombre,Identificacion,Valor apartamento,Abono de apartamento,Numero de apartamento,al compretar estos datos sera creado el saldo pendiente a deber de este mismo ,esta funcionalidad"ABONAR" permite abonar el saldo pendiente de el apartamento hasta consegir una deuda cero  .| Giovanny Alexander  | Felipe Cortes |
 
